@@ -168,60 +168,10 @@ body{font-family:var(--font);font-synthesis:none;font-optical-sizing:auto;-moz-o
 }
 
 .feedback-page {
-  display: grid;
-  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
-  gap: clamp(32px, 6vw, 76px);
+  max-width: 620px;
   padding-block: clamp(44px, 8vw, 108px);
 }
 .feedback-page h1 { font-size: clamp(42px, 6vw, 74px); line-height: 1.04; letter-spacing: -.04em; }
 .feedback-intro { max-width: 36ch; margin-top: 16px; color: var(--muted); font-size: 18px; }
-.feedback-issues { display: inline-block; margin-top: 24px; font-size: 14px; font-weight: 600; }
-.feedback-issues:hover { color: var(--accent); }
-.feedback-panel {
-  min-width: 0;
-  padding: clamp(20px, 3vw, 34px);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  background: var(--soft);
-}
-.feedback-panel fieldset { min-width: 0; margin: 0 0 25px; padding: 0; border: 0; }
-.feedback-panel legend, .feedback-label { padding: 0; font-size: 14px; font-weight: 650; }
-.feedback-options { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-.feedback-option {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 8px 12px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--panel);
-  font-size: 13px;
-  cursor: pointer;
-}
-.feedback-option:has(:checked) { border-color: var(--accent); }
-.feedback-option input { margin: 0; accent-color: var(--accent); }
-.feedback-label { display: block; margin-bottom: 8px; }
-.feedback-panel textarea {
-  display: block;
-  width: 100%;
-  min-height: 136px;
-  padding: 12px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--panel);
-  color: var(--ink);
-  font: inherit;
-  resize: vertical;
-}
-.feedback-panel textarea::placeholder { color: var(--muted); }
-.feedback-panel textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.feedback-panel textarea[aria-invalid="true"] { border-color: var(--accent); }
+.feedback-page .button { margin-top: 24px; }
 .feedback-privacy { margin-top: 14px; color: var(--muted); font-size: 13px; }
-.feedback-privacy strong { color: var(--ink); }
-.feedback-panel .button { margin-top: 20px; border: 0; min-height: 48px; }
-.feedback-status { margin-top: 10px; color: var(--muted); font-size: 14px; }
-.feedback-status:empty { margin: 0; }
-@media (max-width: 800px) {
-  .feedback-page { max-width: 620px; grid-template-columns: minmax(0, 1fr); }
-}

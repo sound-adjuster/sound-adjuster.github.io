@@ -1833,12 +1833,12 @@ window.SoundAdjusterLocales = [
     "Os valores predefinidos guardados da demonstração também ficam neste dispositivo e são aplicados após recarregar quando Lembrar está desativado. São mantidos até limpar os dados deste site nas definições do navegador."
   ],
   [
-    "Last updated: 22 November 2026",
-    "Zuletzt aktualisiert: 22. November 2026",
-    "最終更新日：2026年11月22日",
-    "Son güncelleme: 22 Kasım 2026",
-    "Última actualización: 22 de noviembre de 2026",
-    "Última atualização: 22 de novembro de 2026"
+    "Last updated: 1 December 2026",
+    "Zuletzt aktualisiert: 1. Dezember 2026",
+    "最終更新日：2026年12月1日",
+    "Son güncelleme: 1 Aralık 2026",
+    "Última actualización: 1 de diciembre de 2026",
+    "Última atualização: 1 de dezembro de 2026"
   ],
   [
     "Enable JavaScript to use the audio demo.",
@@ -2465,155 +2465,35 @@ window.SoundAdjusterLocales = [
     "Encontrou um erro ou tem uma ideia para o Sound Adjuster?"
   ],
   [
-    "Browse reports on GitHub",
-    "Meldungen auf GitHub ansehen",
-    "GitHub で報告を見る",
-    "GitHub’daki bildirimlere göz at",
-    "Ver informes en GitHub",
-    "Ver relatórios no GitHub"
+    "Open GitHub Issues",
+    "GitHub Issues öffnen",
+    "GitHub Issues を開く",
+    "GitHub Issues’u aç",
+    "Abrir GitHub Issues",
+    "Abrir GitHub Issues"
   ],
   [
-    "Feedback type",
-    "Art des Feedbacks",
-    "フィードバックの種類",
-    "Geri bildirim türü",
-    "Tipo de comentario",
-    "Tipo de comentário"
+    "Issues are public. Please leave out personal information.",
+    "Issues sind öffentlich. Bitte gib keine personenbezogenen Daten an.",
+    "Issue は公開されます。個人情報は記載しないでください。",
+    "GitHub bildirimleri herkese açıktır. Lütfen kişisel bilgi paylaşma.",
+    "Los issues son públicos. No incluyas información personal.",
+    "Os issues são públicos. Não inclua informações pessoais."
   ],
   [
-    "Bug report",
-    "Fehlermeldung",
-    "不具合の報告",
-    "Hata bildirimi",
-    "Informe de error",
-    "Relatório de erro"
+    "Your rights under Turkish data protection law",
+    "Deine Rechte nach türkischem Datenschutzrecht",
+    "トルコの個人情報保護法に基づく権利",
+    "KVKK kapsamındaki hakların",
+    "Tus derechos según la ley turca de protección de datos",
+    "Os seus direitos ao abrigo da lei turca de proteção de dados"
   ],
   [
-    "Feature request",
-    "Funktionswunsch",
-    "機能の提案",
-    "Özellik önerisi",
-    "Sugerencia de función",
-    "Sugestão de funcionalidade"
+    "Under Article 11 of Law No. 6698, you can ask whether your personal data is processed, how and why it is used, and who receives it in Türkiye or abroad. You can request correction of inaccurate or incomplete data, erasure or destruction under Article 7, and notification of these actions to recipients. You can object to an adverse outcome based solely on automated analysis and seek compensation for damage caused by unlawful processing.",
+    "Nach Artikel 11 des Gesetzes Nr. 6698 kannst du Auskunft darüber verlangen, ob, wie und zu welchem Zweck deine Daten verarbeitet werden und wer sie im In- oder Ausland erhält. Du kannst die Berichtigung falscher oder unvollständiger Daten, die Löschung oder Vernichtung nach Artikel 7 und die Benachrichtigung der Empfänger verlangen. Du kannst einem für dich nachteiligen Ergebnis einer ausschließlich automatisierten Analyse widersprechen und bei rechtswidriger Verarbeitung Ersatz für entstandene Schäden verlangen.",
+    "法律第6698号第11条に基づき、個人データの処理の有無、内容、目的、目的に沿った利用かどうか、トルコ国内外の提供先を確認できます。不正確または不完全なデータの訂正、第7条の条件に基づく消去・廃棄、および提供先への通知を求められます。自動分析のみによる不利益な結果に異議を申し立て、違法な処理による損害の賠償を請求できます。",
+    "6698 sayılı Kanun’un 11. maddesi uyarınca kişisel verilerinin işlenip işlenmediğini sorabilir, işlenmişse bilgi isteyebilirsin. İşleme amacını, verilerinin bu amaca uygun kullanılıp kullanılmadığını ve yurt içinde veya dışında kimlere aktarıldığını öğrenebilirsin. Eksik ya da yanlış verilerin düzeltilmesini, 7. maddedeki şartlarla silinmesini veya yok edilmesini ve bu işlemlerin verilerin aktarıldığı kişilere bildirilmesini isteyebilirsin. Yalnızca otomatik analiz sonucunda aleyhine çıkan bir sonuca itiraz edebilir, hukuka aykırı işleme nedeniyle uğradığın zararın giderilmesini talep edebilirsin.",
+    "El artículo 11 de la Ley n.º 6698 te permite saber si se tratan tus datos, cómo se usan, con qué fin y quién los recibe en Turquía o en el extranjero. Puedes pedir que se corrijan datos inexactos o incompletos, que se supriman o destruyan conforme al artículo 7 y que se informe a los destinatarios. Puedes oponerte a resultados perjudiciales basados exclusivamente en análisis automatizados y reclamar una indemnización por daños derivados del tratamiento ilícito.",
+    "O artigo 11.º da Lei n.º 6698 permite saber se os seus dados são tratados, como são utilizados, para que fins e quem os recebe na Turquia ou no estrangeiro. Pode pedir a retificação de dados incorretos ou incompletos, o apagamento ou a destruição nos termos do artigo 7.º e a comunicação destas medidas aos destinatários. Pode contestar resultados prejudiciais baseados exclusivamente em análise automatizada e pedir indemnização por danos causados por tratamento ilícito."
   ],
-  [
-    "General feedback",
-    "Allgemeines Feedback",
-    "その他のご意見",
-    "Genel görüş",
-    "Comentario general",
-    "Comentário geral"
-  ],
-  [
-    "Your message",
-    "Deine Nachricht",
-    "メッセージ",
-    "Mesajın",
-    "Tu mensaje",
-    "A sua mensagem"
-  ],
-  [
-    "Tell us about your experience.",
-    "Erzähl uns von deiner Erfahrung.",
-    "使ってみた感想をお聞かせください。",
-    "Sound Adjuster deneyimini anlat.",
-    "Cuéntanos tu experiencia.",
-    "Conte-nos a sua experiência."
-  ],
-  [
-    "Feedback is anonymous.",
-    "Dein Feedback ist anonym.",
-    "匿名で送信できます。",
-    "Geri bildirim anonimdir.",
-    "Los comentarios son anónimos.",
-    "Os comentários são anónimos."
-  ],
-  [
-    "We only receive the category you choose and the message you write. Please leave out personal details.",
-    "Wir erhalten nur die gewählte Kategorie und deine Nachricht. Bitte gib keine persönlichen Daten an.",
-    "選んだ種類と入力したメッセージだけが届きます。個人情報は入力しないでください。",
-    "Yalnızca seçtiğin kategori ve yazdığın mesaj bize ulaşır. Mesajına kişisel bilgi ekleme.",
-    "Solo recibimos la categoría que elijas y el mensaje que escribas. Evita incluir datos personales.",
-    "Só recebemos a categoria escolhida e a mensagem que escrever. Evite incluir dados pessoais."
-  ],
-  [
-    "Send feedback",
-    "Feedback senden",
-    "フィードバックを送信",
-    "Geri bildirim gönder",
-    "Enviar comentario",
-    "Enviar comentário"
-  ],
-  [
-    "Feedback delivery is not available yet.",
-    "Feedback kann noch nicht gesendet werden.",
-    "フィードバックの送信はまだ利用できません。",
-    "Geri bildirim gönderimi henüz kullanılamıyor.",
-    "El envío de comentarios aún no está disponible.",
-    "O envio de comentários ainda não está disponível."
-  ],
-  [
-    "Enter a message before sending.",
-    "Gib vor dem Senden eine Nachricht ein.",
-    "送信する前にメッセージを入力してください。",
-    "Göndermeden önce bir mesaj yaz.",
-    "Escribe un mensaje antes de enviarlo.",
-    "Escreva uma mensagem antes de enviar."
-  ],
-  [
-    "Sending feedback…",
-    "Feedback wird gesendet…",
-    "送信中…",
-    "Geri bildirim gönderiliyor…",
-    "Enviando comentario…",
-    "A enviar comentário…"
-  ],
-  [
-    "Your feedback could not be sent. Please try again.",
-    "Dein Feedback konnte nicht gesendet werden. Bitte versuche es erneut.",
-    "送信できませんでした。もう一度お試しください。",
-    "Geri bildirimin gönderilemedi. Tekrar dene.",
-    "No hemos podido enviar tu comentario. Inténtalo de nuevo.",
-    "Não foi possível enviar o seu comentário. Tente novamente."
-  ],
-  [
-    "Thanks. Your feedback was sent.",
-    "Danke. Dein Feedback wurde gesendet.",
-    "ご協力ありがとうございます。送信しました。",
-    "Teşekkürler. Geri bildirimin gönderildi.",
-    "Gracias. Tu comentario se ha enviado.",
-    "Obrigado. O seu comentário foi enviado."
-  ],
-  [
-    "Our feedback form asks only for a category and message. Leave out personal details. We receive the feedback by email.",
-    "Unser Feedbackformular fragt nur nach einer Kategorie und deiner Nachricht. Bitte gib keine persönlichen Daten an. Wir erhalten dein Feedback per E-Mail.",
-    "フィードバックフォームには、種類とメッセージだけを入力します。個人情報は入力しないでください。フィードバックはメールで受け取ります。",
-    "Geri bildirim formunda yalnızca kategori ve mesaj istenir. Kişisel bilgi ekleme. Geri bildirimleri e-postayla alırız.",
-    "El formulario solo pide una categoría y un mensaje. Evita incluir datos personales. Recibimos los comentarios por correo electrónico.",
-    "O formulário só pede uma categoria e uma mensagem. Evite incluir dados pessoais. Recebemos os comentários por e-mail."
-  ],
-  [
-    "Formspree handles the submission and may use your IP address to operate and secure the service.",
-    "Formspree verarbeitet deine Einsendung und kann deine IP-Adresse für den Betrieb und die Sicherheit des Dienstes verwenden.",
-    "Formspree が送信を処理し、サービスの運用やセキュリティのために IP アドレスを使用する場合があります。",
-    "Gönderimi Formspree işler. Hizmet, işletim ve güvenlik için IP adresini kullanabilir.",
-    "Formspree procesa el envío y puede utilizar tu dirección IP para operar y proteger el servicio.",
-    "A Formspree processa o envio e pode utilizar o seu endereço IP para operar e proteger o serviço."
-  ],
-  [
-    "Formspree privacy policy",
-    "Datenschutzerklärung von Formspree",
-    "Formspree のプライバシーポリシー",
-    "Formspree gizlilik politikası",
-    "Política de privacidad de Formspree",
-    "Política de privacidade da Formspree"
-  ],
-  [
-    "Formspree delivers these submissions to us by email and stores them in its dashboard. Formspree may process connection data, such as IP addresses, to operate its service and prevent abuse.",
-    "Formspree leitet diese Einsendungen per E-Mail an uns weiter und speichert sie im Dashboard. Der Dienst kann Verbindungsdaten wie IP-Adressen für den Betrieb und zur Missbrauchsbekämpfung verarbeiten.",
-    "Formspree は送信内容をメールで当方に届け、ダッシュボードにも保存します。同サービスは運用や不正利用防止のために、IP アドレスなどの接続情報を処理する場合があります。",
-    "Formspree, gönderimleri bize e-postayla iletir ve kendi panelinde saklar. Hizmetin işletilmesi ve kötüye kullanımın önlenmesi için IP adresi gibi bağlantı bilgilerini işleyebilir.",
-    "Formspree nos envía los comentarios por correo electrónico y los guarda en su panel. Puede tratar datos de conexión, como las direcciones IP, para operar el servicio y evitar abusos.",
-    "A Formspree envia-nos os comentários por e-mail e guarda-os no painel. Pode tratar dados de ligação, como endereços IP, para operar o serviço e prevenir utilizações indevidas."
-  ]
 ];
