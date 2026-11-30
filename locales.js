@@ -897,36 +897,20 @@ window.SoundAdjusterLocales = [
     "Onde posso obter ajuda?"
   ],
   [
-    "Email",
-    "Schreib an",
-    "メール：",
-    "E-posta:",
-    "Escribe a",
-    "Envie um email para"
+    "You can open an issue on GitHub.",
+    "Du kannst ein Issue auf GitHub erstellen.",
+    "GitHub で Issue を作成できます。",
+    "GitHub üzerinden issue açabilirsiniz.",
+    "Puedes abrir una incidencia en GitHub.",
+    "Pode abrir um issue no GitHub."
   ],
   [
-    "or",
-    "oder",
-    "または",
-    "veya",
-    "o",
-    "ou"
-  ],
-  [
-    "open an issue on GitHub",
-    "erstelle ein Issue auf GitHub",
-    "GitHub で Issue を作成",
-    "GitHub’da bir sorun bildir",
-    "abre una incidencia en GitHub",
-    "abra um problema no GitHub"
-  ],
-  [
-    ". Include your Firefox version and the website where the problem occurs.",
-    ". Nenne bitte deine Firefox-Version und die Website, auf der das Problem auftritt.",
-    "。Firefox のバージョンと、問題が起きるサイトをお知らせください。",
-    ". Firefox sürümünü ve sorunun yaşandığı web sitesini belirt.",
-    ". Indica tu versión de Firefox y la página donde ocurre el problema.",
-    ". Indique a versão do Firefox e o site onde o problema ocorre."
+    "Include your Firefox version and the website where the problem occurs.",
+    "Nenne bitte deine Firefox-Version und die Website, auf der das Problem auftritt.",
+    "Firefox のバージョンと、問題が起きるサイトをお知らせください。",
+    "Firefox sürümünü ve sorunun yaşandığı web sitesini belirt.",
+    "Indica tu versión de Firefox y la página donde ocurre el problema.",
+    "Indique a versão do Firefox e o site onde o problema ocorre."
   ],
   [
     "Install Sound Adjuster",
@@ -951,14 +935,6 @@ window.SoundAdjusterLocales = [
     "tropic tarafından geliştirildi. Ücretsiz ve açık kaynak.",
     "Creado por tropic. Gratis y de código abierto.",
     "Criado por tropic. Gratuito e de código aberto."
-  ],
-  [
-    "Get in touch",
-    "Kontakt",
-    "お問い合わせ",
-    "İletişime geç",
-    "Contactar",
-    "Entre em contacto"
   ],
   [
     "Sound Adjuster – Firefox Volume Booster & Equalizer",
@@ -1305,28 +1281,12 @@ window.SoundAdjusterLocales = [
     "As ligações para a Mozilla e o GitHub levam aos respetivos serviços, onde se aplicam as suas políticas de privacidade. As ligações de instalação incluem uma etiqueta de campanha geral que identifica este site, não um visitante individual."
   ],
   [
-    "If you contact us",
-    "Wenn du uns kontaktierst",
-    "お問い合わせについて",
-    "Bize ulaşırsan",
-    "Si te pones en contacto",
-    "Se nos contactar"
-  ],
-  [
-    "If you email us, we receive your address and the information you send. Anyone can read issues you post in our GitHub repository. Leave out private information.",
-    "Wenn du uns eine E-Mail schickst, erhalten wir deine Adresse und die Angaben, die du uns sendest. Issues, die du in unserem GitHub-Repository erstellst, sind öffentlich. Lass private Informationen weg.",
-    "メールでお問い合わせいただくと、メールアドレスと送信内容を受け取ります。GitHubリポジトリに投稿したIssueは誰でも読めます。個人情報や非公開の情報は書かないでください。",
-    "Bize e-posta gönderirsen adresini ve gönderdiğin bilgileri alırız. GitHub depomuzda açtığın sorun kayıtlarını herkes okuyabilir. Özel bilgilerini paylaşma.",
-    "Si nos escribes por correo, recibimos tu dirección y la información que envíes. Cualquiera puede leer las incidencias que publiques en nuestro repositorio de GitHub. Evita incluir información privada.",
-    "Se nos enviar um e-mail, recebemos o seu endereço e a informação que enviar. Qualquer pessoa pode ler as ocorrências que publicar no nosso repositório do GitHub. Evite incluir informações privadas."
-  ],
-  [
-    "Privacy questions:",
-    "Fragen zum Datenschutz:",
-    "プライバシーに関するお問い合わせ：",
-    "Gizlilik soruları için:",
-    "Preguntas sobre privacidad:",
-    "Questões sobre privacidade:"
+    "Feedback on GitHub",
+    "Feedback auf GitHub",
+    "GitHub でのフィードバック",
+    "GitHub üzerinden geri bildirim",
+    "Comentarios en GitHub",
+    "Comentários no GitHub"
   ],
   [
     "Last updated: 3 September 2026",
@@ -2457,12 +2417,12 @@ window.SoundAdjusterLocales = [
     "Envie os seus comentários."
   ],
   [
-    "Found a bug or have an idea for Sound Adjuster?",
-    "Hast du einen Fehler gefunden oder eine Idee für Sound Adjuster?",
-    "Sound Adjuster の不具合や改善案はありますか？",
-    "Sound Adjuster’da bir hata mı fark ettin, yoksa bir önerin mi var?",
-    "¿Has encontrado un error o tienes una idea para Sound Adjuster?",
-    "Encontrou um erro ou tem uma ideia para o Sound Adjuster?"
+    "You can open an issue on GitHub to report a bug or suggest a feature.",
+    "Du kannst auf GitHub ein Issue erstellen, um einen Fehler zu melden oder eine Funktion vorzuschlagen.",
+    "不具合の報告や機能の提案は、GitHub で Issue を作成してください。",
+    "Hata bildirmek veya özellik önermek için GitHub üzerinden issue açabilirsiniz.",
+    "Puedes abrir una incidencia en GitHub para informar de un error o sugerir una función.",
+    "Pode abrir um issue no GitHub para comunicar um erro ou sugerir uma funcionalidade."
   ],
   [
     "Open GitHub Issues",
