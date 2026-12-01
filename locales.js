@@ -2441,7 +2441,7 @@ window.SoundAdjusterLocales = [
     "Os issues são públicos. Não inclua informações pessoais."
   ],
   [
-    "Your rights under Turkish data protection law",
+    "Privacy rights",
     "Deine Rechte nach türkischem Datenschutzrecht",
     "トルコの個人情報保護法に基づく権利",
     "KVKK kapsamındaki hakların",
@@ -2449,7 +2449,7 @@ window.SoundAdjusterLocales = [
     "Os seus direitos ao abrigo da lei turca de proteção de dados"
   ],
   [
-    "For your rights regarding personal data, see Article 11 of Türkiye’s Personal Data Protection Law (Law No. 6698).",
+    "For your privacy rights, see Article 11 of Law No. 6698.",
     "Deine Rechte in Bezug auf personenbezogene Daten findest du in Artikel 11 des türkischen Datenschutzgesetzes (Gesetz Nr. 6698).",
     "個人データに関する権利については、トルコの個人データ保護法（法律第6698号）第11条をご覧ください。",
     "Kişisel verilerinle ilgili hakların için 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun 11. maddesine bakabilirsin.",
